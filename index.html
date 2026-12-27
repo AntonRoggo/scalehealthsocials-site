@@ -5,193 +5,33 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Scale Health Socials | Creative Strategy for Health Brands</title>
 <meta name="description" content="Creative strategy and full-service Meta ads for DTC health and wellness brands.">
-<meta name="theme-color" content="#010806">
-<link rel="preload" as="image" href="art/rim-hero.webp" media="(min-width: 641px)">
-<link rel="preload" as="image" href="art/rim-hero-m.webp" media="(max-width: 640px)">
-<link rel="icon" href="shs-logo.png">
+<meta name="theme-color" content="#193924">
+<link rel="canonical" href="https://scalehealthsocials.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Scale Health Socials">
+<meta property="og:title" content="Scale Health Socials | Creative Strategy for Health Brands">
+<meta property="og:description" content="Creative strategy and full-service Meta ads for DTC health and wellness brands.">
+<meta property="og:url" content="https://scalehealthsocials.com/">
+<meta property="og:image" content="https://scalehealthsocials.com/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Scale Health Socials. Ads that scale health brands.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<style>
-/* Black page with one thin green rim of light. No white in the gradient, and text always sits on black.
-   The art is drawn by make_art_dark.py in creatives/scalehealthsocials-mockups/2026-12-26-gradients/ */
-:root { color-scheme: dark; --bg: #010806; --panel: #06130d; --form: #04110b; --field: #0a1c14; --line: rgba(214,244,226,.10); --line-2: rgba(214,244,226,.20); --tint: rgba(255,255,255,.08);
-  --text: #f3f7ee; --mid: #a3b8ac; --soft: #7f978a; --fade: #789084; --accent: #4fd39e; --dot: #4fd39e; --focus: #4fd39e;
-  --btn: #f3f1e4; --btn-text: #01160d; --btn-hover: #4fd39e; }
-* { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
-body { background: var(--bg); color: var(--text); font-family: "Inter", system-ui, sans-serif; font-size: 16px; line-height: 1.6; letter-spacing: -.011em; -webkit-font-smoothing: antialiased; }
-a { color: inherit; text-decoration: none; }
-[hidden] { display: none !important; }
-:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
-.wrap { max-width: 1168px; margin: 0 auto; padding: 0 24px; }
-.mono { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 12px; letter-spacing: .04em; text-transform: uppercase; color: var(--soft); }
-.btn { display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; background: var(--btn); color: var(--btn-text); font-weight: 500; font-size: 14px; padding: 9px 18px; border-radius: 999px; border: 1px solid transparent; transition: background .15s ease, color .15s ease, border-color .15s ease; }
-.btn:hover { background: var(--btn-hover); }
-.btn-lg { font-size: 15px; padding: 12px 22px; }
-.btn-quiet { background: transparent; color: var(--text); border-color: var(--line-2); }
-.btn-quiet:hover { background: var(--tint); }
-.arrow { transition: transform .15s ease; }
-.btn:hover .arrow { transform: translateX(2px); }
-
-header { position: sticky; top: 0; z-index: 20; height: 64px; margin-bottom: -64px; color: #fff; transition: background .2s ease, color .2s ease; }
-.nav { display: flex; align-items: center; justify-content: space-between; height: 64px; }
-.brand { display: flex; align-items: center; gap: 10px; font-weight: 600; font-size: 15px; letter-spacing: -.02em; }
-.brand img { width: 30px; height: 30px; border-radius: 50%; }
-.nav-right { display: flex; align-items: center; gap: 30px; }
-.nav-links { display: flex; gap: 26px; font-size: 14px; }
-.nav-links a { opacity: .86; } .nav-links a:hover { opacity: 1; }
-
-.hero { position: relative; overflow: hidden; }
-.hero > .wrap, .final > .wrap { position: relative; }
-.hero::before, .final::before { content: ""; position: absolute; inset: 0; pointer-events: none; background-repeat: no-repeat; }
-.pill { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; border-radius: 999px; padding: 5px 13px 5px 6px; margin-bottom: 28px; }
-.pill i { white-space: nowrap; font-style: normal; font-size: 11px; font-weight: 600; border-radius: 999px; padding: 2px 8px; }
-h1 { font-size: clamp(46px, 7vw, 84px); line-height: 1; letter-spacing: -.05em; font-weight: 600; max-width: 720px; text-wrap: balance; }
-.lede { margin-top: 24px; max-width: 540px; font-size: 18px; line-height: 1.55; }
-.hero-ctas { display: flex; gap: 10px; margin-top: 34px; flex-wrap: wrap; }
-
-.shot { position: relative; border: 1px solid var(--line-2); border-radius: 14px; background: var(--panel); overflow: hidden; }
-.shot-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 20px; border-bottom: 1px solid var(--line); }
-.shot-bar .title { font-size: 14px; font-weight: 500; }
-.shot-bar .live { font-size: 12px; color: var(--accent); }
-table.ads { width: 100%; border-collapse: collapse; font-size: 14px; }
-table.ads th { text-align: right; font-family: "JetBrains Mono", ui-monospace, monospace; font-weight: 400; font-size: 11px; letter-spacing: .05em; text-transform: uppercase; color: var(--soft); padding: 14px 20px; border-bottom: 1px solid var(--line); }
-table.ads th:first-child, table.ads td:first-child { text-align: left; }
-table.ads td { text-align: right; padding: 15px 20px; border-bottom: 1px solid var(--line); color: var(--mid); font-variant-numeric: tabular-nums; }
-table.ads td:first-child { color: var(--text); font-variant-numeric: normal; }
-table.ads td.hi { color: var(--accent); font-weight: 500; }
-table.ads tr:last-child td { border-bottom: none; }
-.totals { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line); }
-.total { padding: 28px 30px; border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
-.total:nth-child(3n+1) { border-left: none; } .total:nth-child(-n+3) { border-top: none; }
-.total b { display: block; font-size: 40px; line-height: 1.25; font-weight: 600; letter-spacing: -.04em; margin: 10px 0 4px; }
-.total p { color: var(--mid); font-size: 14px; }
-.note { color: var(--soft); font-size: 13px; margin-top: 16px; }
-
-section { padding: 120px 0; }
-.statement { font-size: clamp(28px, 3.8vw, 44px); line-height: 1.15; letter-spacing: -.035em; font-weight: 600; max-width: 980px; margin-top: 18px; }
-.statement span { color: var(--fade); }
-.head { max-width: 640px; margin-bottom: 56px; }
-.head h2 { font-size: clamp(32px, 4.4vw, 52px); line-height: 1.05; letter-spacing: -.04em; font-weight: 600; margin-top: 14px; text-wrap: balance; }
-.head p { color: var(--mid); font-size: 17px; margin-top: 16px; }
-.rule { border-top: 1px solid var(--line); }
-
-.services { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-.card { border: 1px solid var(--line); border-radius: 14px; background: var(--panel); padding: 34px; display: flex; flex-direction: column; }
-.card h3 { font-size: 26px; line-height: 1.2; font-weight: 600; letter-spacing: -.03em; margin: 12px 0 8px; }
-.card > p { color: var(--mid); margin-bottom: 26px; }
-.card ul { list-style: none; flex: 1; margin-bottom: 32px; }
-.card li { display: flex; gap: 12px; padding: 11px 0; border-top: 1px solid var(--line); font-size: 15px; }
-.card li::before { content: ""; flex: none; width: 8px; height: 8px; margin-top: 8px; border-radius: 50%; background: var(--dot); }
-.card .btn { align-self: flex-start; }
-.card.feature { background-size: cover; background-position: right bottom; background-repeat: no-repeat; border: 0; color: #fff; }
-.card.feature .mono, .card.feature > p { color: rgba(255,255,255,.84); }
-.card.feature li { border-color: rgba(255,255,255,.18); }
-.card.feature ul { margin-bottom: 120px; }
-
-.steps { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--line-2); }
-.step { padding: 26px 26px 0 0; }
-.step + .step { border-left: 1px solid var(--line); padding-left: 26px; }
-.step .mono { color: var(--accent); }
-.step h4 { font-size: 17px; font-weight: 600; letter-spacing: -.02em; margin: 14px 0 8px; }
-.step p { color: var(--mid); font-size: 15px; }
-
-.faq { max-width: 760px; }
-details { border-top: 1px solid var(--line-2); padding: 22px 0; }
-details:last-child { border-bottom: 1px solid var(--line-2); }
-summary { cursor: pointer; font-size: 17px; font-weight: 500; list-style: none; display: flex; justify-content: space-between; gap: 20px; }
-summary::-webkit-details-marker { display: none; }
-summary::after { content: "+"; color: var(--accent); font-size: 22px; line-height: 1; transition: transform .2s ease; }
-details[open] summary::after { transform: rotate(45deg); }
-details p { color: var(--mid); margin-top: 12px; max-width: 640px; }
-
-.final { position: relative; text-align: center; padding: 130px 0 150px; overflow: hidden; }
-.final img { width: 60px; height: 60px; border-radius: 50%; margin-bottom: 26px; }
-.final h2 { font-size: clamp(36px, 5vw, 60px); line-height: 1.04; letter-spacing: -.045em; font-weight: 600; max-width: 760px; margin: 0 auto; text-wrap: balance; }
-.final .wrap > p { font-size: 17px; margin: 18px auto 44px; max-width: 520px; }
-.apply { max-width: 740px; margin: 0 auto; text-align: left; display: grid; gap: 16px; background: var(--form); border: 1px solid var(--line-2); border-radius: 18px; padding: 34px; }
-.apply .row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-.apply label { display: grid; gap: 7px; font-size: 13px; color: var(--mid); }
-.apply input, .apply select, .apply textarea { width: 100%; font: inherit; font-size: 16px; color: var(--text); background-color: var(--field); border: 1px solid var(--line-2); border-radius: 10px; padding: 11px 14px; transition: border-color .15s ease; }
-.apply ::placeholder { color: var(--soft); }
-.apply select { appearance: none; background-image: linear-gradient(45deg, transparent 50%, var(--mid) 50%), linear-gradient(135deg, var(--mid) 50%, transparent 50%); background-position: calc(100% - 18px) 52%, calc(100% - 13px) 52%; background-size: 5px 5px; background-repeat: no-repeat; }
-.apply input:focus, .apply select:focus, .apply textarea:focus { border-color: var(--focus); outline: 1px solid var(--focus); }
-.apply textarea { resize: vertical; }
-.apply .btn { justify-self: start; cursor: pointer; margin-top: 6px; font-family: inherit; }
-.apply .hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
-footer { padding: 28px 0; font-size: 13px; }
-footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
-
-/* apply form: missing answers, and the two thank you boxes */
-.apply .invalid { border-color: #ff8a80; }
-.form-error { color: #ff9d94; font-size: 14px; }
-.apply-done { max-width: 600px; margin: 0 auto; border: 1px solid var(--line-2); border-radius: 18px; padding: 40px 34px; background: var(--form); }
-.apply-done h3 { font-size: 26px; line-height: 1.2; font-weight: 600; letter-spacing: -.03em; }
-.apply-done p { color: var(--mid); margin: 10px auto 24px; }
-.apply-done p:last-child { margin-bottom: 0; }
-
-@media (max-width: 900px) {
-  .total { padding: 22px; } .total b { font-size: 34px; }
-  .steps { grid-template-columns: 1fr 1fr; }
-  table.ads .hide-sm { display: none; }
-  .step { padding-bottom: 26px; }
-  .step:nth-child(3) { border-left: none; padding-left: 0; }
-  .step:nth-child(n+3) { border-top: 1px solid var(--line); }
-  .nav-links { display: none; }
-}
-@media (max-width: 640px) {
-  .wrap { padding: 0 16px; }
-  section { padding: 84px 0; }
-  .lede { font-size: 17px; }
-  .brand span { display: none; } /* room for the long button */
-  .totals, .services, .steps, .apply .row { grid-template-columns: 1fr; }
-  .total, .total:nth-child(-n+3) { border-left: none; border-top: 1px solid var(--line); }
-  .total:first-child { border-top: none; }
-  .step, .step + .step { border-left: none; padding-left: 0; padding-right: 0; border-top: 1px solid var(--line); }
-  .step:first-child { border-top: none; }
-  .card { padding: 26px; }
-  .card.feature ul { margin-bottom: 150px; }
-  .shot-bar .live { display: none; }
-  table.ads th, table.ads td { padding: 12px 14px; }
-  .final { padding: 84px 0 110px; }
-  .apply { padding: 22px 18px; }
-}
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
-header.stuck { background: #02130c; border-bottom: 1px solid var(--line); }
-.hero { padding: 172px 0 0; }
-.hero::before { bottom: auto; height: 1000px; background-image: url(art/rim-hero.webp); background-position: center top; background-size: max(2400px, 100%) 1000px; }
-.pill { color: #d5e4da; background: rgba(255,255,255,.04); border: 1px solid var(--line-2); }
-.pill i { background: #4fd39e; color: #01160d; }
-.lede { color: var(--mid); }
-.shot { margin-top: 128px; }
-.card.feature { background-color: #04110b; background-image: url(art/rim-card.webp); border: 1px solid rgba(79,211,158,.38); }
-.card.feature .mono { color: var(--accent); }
-.card.feature > p { color: var(--mid); }
-.card.feature li { border-color: var(--line); }
-.card.feature ul { margin-bottom: 90px; }
-/* the rim is held at a set size, so it stays put when the form turns into the thank you box */
-.final { border-top: 1px solid var(--line); }
-.final::before { background-image: url(art/rim-final.webp); background-position: center top; background-size: max(2400px, 100%) 900px; }
-.final .wrap > p { color: var(--mid); }
-footer { background: #010806; color: var(--mid); }
-footer a:hover { color: var(--text); }
-@media (max-width: 640px) {
-  .hero { padding-top: 116px; }
-  .hero::before { height: 900px; background-image: url(art/rim-hero-m.webp); background-size: max(480px, 100%) 900px; }
-  .shot { margin-top: 92px; }
-  .card.feature { background-size: auto 100%; }
-  .final::before { background-image: url(art/rim-final-m.webp); background-size: max(480px, 100%) 900px; }
-}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="river">
 
 <header>
   <div class="wrap nav">
-    <a href="#" class="brand"><img src="shs-logo.png" alt=""><span>Scale Health Socials</span></a>
+    <a href="#" class="brand"><img src="logo-mark.png" width="34" height="34" alt="Scale Health Socials"><span aria-hidden="true">Scale Health Socials</span></a>
     <div class="nav-right">
-      <nav class="nav-links">
+      <nav class="nav-links" aria-label="Main">
         <a href="#why">Why us</a>
         <a href="#services">Services</a>
         <a href="#process">Process</a>
@@ -205,59 +45,59 @@ footer a:hover { color: var(--text); }
 <main>
   <section class="hero">
     <div class="wrap">
-      <div class="pill"><i>Now booking</i>For health brands spending $100K+ a month on Meta</div>
-      <h1>Ads that scale health brands.</h1>
-      <p class="lede">We write the ads behind six-figure winners for health and wellness brands. Hire us for the strategy, or for the whole team to make and run the ads.</p>
-      <div class="hero-ctas">
-        <a class="btn btn-lg" href="#apply">Book an ad creative audit <span class="arrow">→</span></a>
-        <a class="btn btn-lg btn-quiet" href="#services">See the services</a>
+      <div class="top">
+        <div class="tag label"><i>Now booking</i>For health brands spending $100K+ a month on Meta</div>
+        <h1>Ads that scale health brands.</h1>
+        <p class="lede aside">We write the ads behind six-figure winners for health and wellness brands. Hire us for the strategy, or for the whole team to make and run the ads.</p>
+        <div class="ctas">
+          <a class="btn btn-lg" href="#apply">Book an ad creative audit <span aria-hidden="true">→</span></a>
+          <a class="btn btn-lg btn-quiet" href="#services">See the services</a>
+        </div>
       </div>
 
-      <div class="shot">
-        <div class="shot-bar">
-          <div class="title">Results</div>
-          <div class="live">From the brands' ad accounts</div>
-        </div>
-        <table class="ads">
+      <div class="results sheet">
+        <div class="bar"><h2>Results</h2><span class="source aside">From the brands' ad accounts</span></div>
+        <table>
           <thead><tr><th>Ad</th><th>Spend</th><th class="hide-sm">Purchases</th><th>CPA</th><th class="hide-sm">Hook rate</th></tr></thead>
           <tbody>
-            <tr><td>Founder story</td><td class="hi">$200K+</td><td class="hide-sm">n/a</td><td>$79.55</td><td class="hide-sm">56.8%</td></tr>
-            <tr><td>Longest-living people</td><td class="hi">$130K+</td><td class="hide-sm">1,379</td><td>$94.75</td><td class="hide-sm">56.3%</td></tr>
-            <tr><td>Founder FAQ</td><td class="hi">$118,363</td><td class="hide-sm">2,073</td><td>$57.10</td><td class="hide-sm">29%</td></tr>
-            <tr><td>Ingredient confession</td><td class="hi">$71,568</td><td class="hide-sm">2,014</td><td>$35.54</td><td class="hide-sm">30.3%</td></tr>
-            <tr><td>Esthetician story</td><td class="hi">$52,604</td><td class="hide-sm">982</td><td>$53.57</td><td class="hide-sm">71.7%</td></tr>
+            <tr><td>Founder story</td><td><mark>$200K+</mark></td><td class="hide-sm">n/a</td><td>$79.55</td><td class="hide-sm">56.8%</td></tr>
+            <tr><td>Longest-living people</td><td><mark>$130K+</mark></td><td class="hide-sm">1,379</td><td>$94.75</td><td class="hide-sm">56.3%</td></tr>
+            <tr><td>Founder FAQ</td><td><mark>$118,363</mark></td><td class="hide-sm">2,073</td><td>$57.10</td><td class="hide-sm">29%</td></tr>
+            <tr><td>Ingredient confession</td><td><mark>$71,568</mark></td><td class="hide-sm">2,014</td><td>$35.54</td><td class="hide-sm">30.3%</td></tr>
+            <tr><td>Esthetician story</td><td><mark>$52,604</mark></td><td class="hide-sm">982</td><td>$53.57</td><td class="hide-sm">71.7%</td></tr>
           </tbody>
         </table>
         <div class="totals">
-          <div class="total"><div class="mono">Ad spend</div><b>$500K+</b><p>across 7 ads, plus one ad past $200K</p></div>
-          <div class="total"><div class="mono">Ad spend</div><b>$837K</b><p>spent on our creatives, Sep 16 to Oct 22, 2026</p></div>
-          <div class="total"><div class="mono">Ad spend</div><b>$124K+</b><p>across 2 ads, best ROAS 2.60</p></div>
-          <div class="total"><div class="mono">Average hook rate</div><b>46%</b><p>across 11 ads, against a 25% benchmark</p></div>
-          <div class="total"><div class="mono">Average click-through rate</div><b>2.43%</b><p>across the same 11 ads, against a 1% benchmark</p></div>
-          <div class="total"><div class="mono">Purchases</div><b>14,013</b><p>tracked across 11 ads</p></div>
+          <div class="total"><div class="label">Ad spend</div><b class="num">$500K+</b><p>across 7 ads, plus one ad past $200K</p></div>
+          <div class="total"><div class="label">Ad spend</div><b class="num">$837K</b><p>spent on our creatives, Sep 16 to Oct 22, 2026</p></div>
+          <div class="total"><div class="label">Ad spend</div><b class="num">$124K+</b><p>across 2 ads, best ROAS 2.60</p></div>
+          <div class="total"><div class="label">Average hook rate</div><b class="num">46%</b><p>across 11 ads, against a 25% benchmark</p></div>
+          <div class="total"><div class="label">Average click-through rate</div><b class="num">2.43%</b><p>across the same 11 ads, against a 1% benchmark</p></div>
+          <div class="total"><div class="label">Purchases</div><b class="num">14,013</b><p>tracked across 11 ads</p></div>
         </div>
       </div>
-      <p class="note">Shown in dollars, with pound figures converted at 1.33. Averages cover the ads with data for that metric.</p>
+      <p class="small">Shown in dollars, with pound figures converted at 1.33. Averages cover the ads with data for that metric.</p>
     </div>
   </section>
 
-  <section id="why">
+  <section id="why" class="why">
     <div class="wrap">
-      <div class="mono">Why us</div>
-      <p class="statement">Ads that look like organic posts. <span>People scroll straight past anything that looks like an ad. So ours look like the posts they stop for: a founder answering questions, a confession, a story told to camera. The sale comes after they're already watching.</span></p>
+      <div class="label">Why us</div>
+      <h2>Ads that look like organic posts.</h2>
+      <p class="aside">People scroll straight past anything that looks like an ad. So ours look like the posts they stop for: a founder answering questions, a confession, a story told to camera. The sale comes after they're already watching.</p>
     </div>
   </section>
 
   <section id="services" class="rule">
     <div class="wrap">
       <div class="head">
-        <div class="mono">Services</div>
+        <div class="label">Services</div>
         <h2>Two ways to work together.</h2>
-        <p>Already have editors and a media buyer? Take Strategy. Want the ads made and run for you? Take Execution.</p>
+        <p class="aside">Already have editors and a media buyer? Take Strategy. Want the ads made and run for you? Take Execution.</p>
       </div>
       <div class="services">
-        <div class="card">
-          <div class="mono">Creative strategy as a service</div>
+        <div class="card sheet">
+          <div class="label">Creative strategy as a service</div>
           <h3>Strategy</h3>
           <p>Your team makes and runs the ads. We plan the account and write the scripts.</p>
           <ul>
@@ -266,10 +106,10 @@ footer a:hover { color: var(--text); }
             <li>Script writing: hooks, full scripts and shot-by-shot briefs</li>
             <li>Every script built from your reviews, comments and competitor winners</li>
           </ul>
-          <a class="btn btn-quiet" href="#apply">Book an ad creative audit <span class="arrow">→</span></a>
+          <a class="btn btn-quiet" href="#apply">Book an ad creative audit <span aria-hidden="true">→</span></a>
         </div>
-        <div class="card feature">
-          <div class="mono green">Full agency</div>
+        <div class="card sheet feature">
+          <div class="label">Full agency</div>
           <h3>Execution</h3>
           <p>Everything in Strategy, plus our team makes the ads and runs them.</p>
           <ul>
@@ -277,7 +117,7 @@ footer a:hover { color: var(--text); }
             <li>UGC: we find, brief and manage the creators</li>
             <li>Meta media buying: launch, test and scale in your ad account</li>
           </ul>
-          <a class="btn" href="#apply">Book an ad creative audit <span class="arrow">→</span></a>
+          <a class="btn" href="#apply">Book an ad creative audit <span aria-hidden="true">→</span></a>
         </div>
       </div>
     </div>
@@ -286,14 +126,14 @@ footer a:hover { color: var(--text); }
   <section id="process" class="rule">
     <div class="wrap">
       <div class="head">
-        <div class="mono">Process</div>
+        <div class="label">Process</div>
         <h2>No guessing. Every ad starts from proof.</h2>
       </div>
       <div class="steps">
-        <div class="step"><div class="mono">01</div><h4>Dig</h4><p>Read your reviews and comments for the words customers actually use. Pull the competitor ads that are spending.</p></div>
-        <div class="step"><div class="mono">02</div><h4>Angle</h4><p>Pick the wound and the hook. Every hook adapts an ad that already spends money, never a blank page.</p></div>
-        <div class="step"><div class="mono">03</div><h4>Brief</h4><p>Line-by-line scripts with the shot for every line, checked before an editor ever sees them.</p></div>
-        <div class="step"><div class="mono">04</div><h4>Test and iterate</h4><p>Read spend and CPA on every ad. Winners get new hooks and new worlds. Losers get a written reason.</p></div>
+        <div class="step"><div class="label">01</div><h3>Dig</h3><p>Read your reviews and comments for the words customers actually use. Pull the competitor ads that are spending.</p></div>
+        <div class="step"><div class="label">02</div><h3>Angle</h3><p>Pick the wound and the hook. Every hook adapts an ad that already spends money, never a blank page.</p></div>
+        <div class="step"><div class="label">03</div><h3>Brief</h3><p>Line-by-line scripts with the shot for every line, checked before an editor ever sees them.</p></div>
+        <div class="step"><div class="label">04</div><h3>Test and iterate</h3><p>Read spend and CPA on every ad. Winners get new hooks and new worlds. Losers get a written reason.</p></div>
       </div>
     </div>
   </section>
@@ -301,7 +141,7 @@ footer a:hover { color: var(--text); }
   <section id="faq" class="rule">
     <div class="wrap">
       <div class="head">
-        <div class="mono">FAQ</div>
+        <div class="label">FAQ</div>
         <h2>Questions.</h2>
       </div>
       <div class="faq">
@@ -331,18 +171,18 @@ footer a:hover { color: var(--text); }
 
   <section class="final" id="apply">
     <div class="wrap">
-      <img src="shs-logo.png" alt="">
+      <img class="mark" src="logo-mark.png" width="84" height="84" alt="">
       <h2>Want ads like these in your account?</h2>
-      <p>Tell us about your brand. If you're a fit, you'll pick a call time on the next screen.</p>
+      <p class="lede aside">Tell us about your brand. If you're a fit, you'll pick a call time on the next screen.</p>
 
-      <form class="apply" id="applyForm" novalidate>
+      <form class="apply sheet" id="applyForm" novalidate>
         <div class="row">
-          <label>Your name<input name="name" required autocomplete="name"></label>
-          <label>Work email<input name="email" type="email" required autocomplete="email"></label>
+          <label>Your name<input name="name" maxlength="100" required autocomplete="name"></label>
+          <label>Work email<input name="email" type="email" maxlength="200" required autocomplete="email"></label>
         </div>
         <div class="row">
-          <label>Brand<input name="brand" required></label>
-          <label>Website<input name="website" placeholder="brand.com" required></label>
+          <label>Brand<input name="brand" maxlength="120" required></label>
+          <label>Website<input name="website" inputmode="url" autocapitalize="none" maxlength="200" placeholder="brand.com" required></label>
         </div>
         <div class="row">
           <label>Monthly Meta spend
@@ -364,19 +204,19 @@ footer a:hover { color: var(--text); }
             </select>
           </label>
         </div>
-        <label>What's the biggest problem with your ads right now?<textarea name="problem" rows="3"></textarea></label>
-        <label>How did you hear about us?<input name="source"></label>
+        <label>What's the biggest problem with your ads right now?<textarea name="problem" rows="3" maxlength="2000"></textarea></label>
+        <label>How did you hear about us?<input name="source" maxlength="300"></label>
         <input class="hp" name="company_url" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <button class="btn btn-lg" type="submit">Apply <span class="arrow">→</span></button>
-        <p class="form-error" id="formError" hidden>Please fill in the fields above.</p>
+        <button class="btn btn-lg" type="submit">Apply <span aria-hidden="true">→</span></button>
+        <p class="form-error" id="formError" role="alert" hidden></p>
+        <p class="fine">We use your answers to reply to you. See our <a href="/privacy.html">privacy policy</a>.</p>
       </form>
-
-      <div class="apply-done" id="doneFit" hidden>
+      <div class="apply-done sheet" id="doneFit" hidden>
         <h3>You're a fit. Pick a time.</h3>
         <p>We've got your details. Grab a slot and we'll look at your account together.</p>
-        <a class="btn btn-lg" href="https://calendar.app.google/wQyci3ye8D1xXJ6SA" target="_blank" rel="noopener">Book an ad creative audit <span class="arrow">→</span></a>
+        <a class="btn btn-lg" href="https://calendar.app.google/wQyci3ye8D1xXJ6SA" target="_blank" rel="noopener">Book an ad creative audit <span aria-hidden="true">→</span></a>
       </div>
-      <div class="apply-done" id="doneLater" hidden>
+      <div class="apply-done sheet" id="doneLater" hidden>
         <h3>Thanks, we've got it.</h3>
         <p>We usually work with brands spending $100K+ a month on Meta. We'll read your answers and email you.</p>
       </div>
@@ -387,42 +227,48 @@ footer a:hover { color: var(--text); }
 <footer>
   <div class="wrap">
     <div>© 2026 Scale Health Socials</div>
-    <a href="mailto:anton@scalehealthsocials.com">anton@scalehealthsocials.com</a>
+    <nav aria-label="Footer">
+      <a href="/privacy.html">Privacy policy</a>
+      <a href="/terms.html">Terms</a>
+      <a href="mailto:anton@scalehealthsocials.com">anton@scalehealthsocials.com</a>
+    </nav>
   </div>
 </footer>
 
 <script>
-  // The top bar is clear over the gradient and turns solid once you scroll.
   const bar = document.querySelector('header');
   const stick = () => bar.classList.toggle('stuck', scrollY > 24);
   addEventListener('scroll', stick, { passive: true }); stick();
 
-  // Paste the Apps Script web app URL here (see apps-script.gs). Leads go to the SHS Leads sheet.
   const FORM_ENDPOINT = 'https://script.google.com/macros/s/AKfycbwVrVM_k7jtlQmIFcdhCbD-819hhcNyKy7uwszxte0xDAGkpffk0dGKfwI4CfCBGFel5Q/exec';
-  const form = document.getElementById('applyForm');
+  const form = document.getElementById('applyForm'), oops = document.getElementById('formError');
+  const say = (text) => { oops.textContent = text; oops.hidden = !text; };
+  const okEmail = (v) => /^[^@\s]+@[^@\s]+\.[^@\s.]{2,}$/.test(v);
+  const okSite = (v) => /^(https?:\/\/)?[^\s\/.]+(\.[^\s\/.]+)+(\/\S*)?$/i.test(v);
   form.addEventListener('submit', async (ev) => {
     ev.preventDefault();
-    let ok = true;
+    let first = null, text = '';
     form.querySelectorAll('[required]').forEach(el => {
-      const bad = !el.value.trim() || (el.type === 'email' && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(el.value));
-      el.classList.toggle('invalid', bad); if (bad) ok = false;
+      const v = el.value.trim();
+      const why = !v ? 'Please fill in the fields marked in red.' : el.name === 'email' && !okEmail(v) ? 'Please check your email address.' : el.name === 'website' && !okSite(v) ? 'Please check your website. It should look like brand.com.' : '';
+      el.classList.toggle('invalid', !!why); el.setAttribute('aria-invalid', !!why);
+      if (why && !first) first = el;
+      if (why && (!text || !v)) text = why;
     });
-    const oops = document.getElementById('formError');
-    oops.textContent = 'Please fill in the fields above.';
-    oops.hidden = ok;
-    if (!ok) return;
+    say(text);
+    if (first) { first.focus(); return; }
     const data = new URLSearchParams(new FormData(form));
     data.append('page', location.href);
-    const btn = form.querySelector('button'); const label = btn.textContent;
+    const btn = form.querySelector('button'), label = btn.innerHTML;
     btn.disabled = true; btn.textContent = 'Sending...';
-    // Say "done" only when the sheet says it has the answers. The answers stay in the form until then.
-    let sent = false;
-    try { sent = (await (await fetch(FORM_ENDPOINT, { method: 'POST', body: data })).json()).ok === true; }
-    catch (e) { console.warn('lead not sent', e); }
-    if (!sent) {
-      btn.disabled = false; btn.textContent = label;
-      oops.textContent = 'This did not go through. Your answers are still here, so please press the button again. If it happens twice, email anton@scalehealthsocials.com.';
-      oops.hidden = false;
+    // Say "done" only when the answers are really saved. They stay in the form until then.
+    let reply = {};
+    try { reply = await (await fetch(FORM_ENDPOINT, { method: 'POST', body: data })).json(); }
+    catch (e) { console.warn('not sent', e); }
+    if (reply.ok !== true) {
+      btn.disabled = false; btn.innerHTML = label;
+      say(reply.error === 'check' ? 'Something in your answers did not look right. Please check your email and website, then press the button again.'
+        : 'This did not go through. Your answers are still here, so please press the button again. If it happens twice, email anton@scalehealthsocials.com.');
       return;
     }
     const fit = !['Under $50K', '$50K to $100K'].includes(form.spend.value);
