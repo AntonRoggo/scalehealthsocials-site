@@ -20,14 +20,14 @@ h1, h2, h3, .num { font-weight: 600; letter-spacing: -.04em; color: var(--ink); 
 
 header { position: sticky; top: 0; z-index: 20; height: 64px; margin-bottom: -64px; border-bottom: 1px solid transparent; transition: background .2s ease, color .2s ease; }
 .nav { display: flex; align-items: center; justify-content: space-between; height: 64px; }
-.brand { display: flex; align-items: center; gap: 10px; font-weight: 600; font-size: 15px; letter-spacing: -.02em; }
-.brand img { width: 32px; height: 32px; }
+.brand { display: flex; align-items: center; color: var(--forest); padding: 8px 0; transition: color .2s ease; }
+.shs { display: block; width: auto; height: 22px; aspect-ratio: 1904.04 / 737; fill: currentColor; }
 .nav-right { display: flex; align-items: center; gap: 30px; }
 .nav-links { display: flex; gap: 26px; font-size: 14px; }
 .nav-links a { padding: 4px 0; }
 .nav-links a:hover, footer a:hover { text-decoration: underline; text-underline-offset: 4px; }
 .river header:not(.stuck) { color: #fff; }
-.river header:not(.stuck) .brand img { filter: invert(1); }
+.river header:not(.stuck) .brand { color: #fff; }
 .river header:not(.stuck) .btn { background: var(--mint); color: var(--text); } .river header:not(.stuck) .btn:hover { background: var(--lime); }
 header.stuck { background: var(--bg); border-color: var(--line); }
 
@@ -103,7 +103,6 @@ details p { color: var(--mid); margin-top: 12px; max-width: 660px; }
 
 .final { position: relative; overflow: hidden; text-align: center; padding: 120px 0 230px; }
 .final::before { background-image: url(art/river-final.webp); background-position: center bottom; background-size: max(2400px, 100%) 100%; -webkit-mask-image: var(--melt); mask-image: var(--melt); --melt: linear-gradient(transparent 0, rgba(0,0,0,.12) 90px, rgba(0,0,0,.36) 190px, rgba(0,0,0,.68) 310px, rgba(0,0,0,.9) 420px, #000 520px); }
-.final .mark { width: 72px; height: 72px; }
 .final h2 { font-size: clamp(36px, 5vw, 60px); line-height: 1.04; letter-spacing: -.045em; max-width: 760px; margin: 18px auto 0; text-wrap: balance; }
 .final .lede { max-width: 500px; margin: 20px auto 44px; text-wrap: balance; }
 .apply { max-width: 740px; margin: 0 auto; text-align: left; display: grid; gap: 18px; padding: 36px; border-radius: 18px; box-shadow: 0 30px 60px -30px rgba(18,48,30,.4); }
@@ -150,7 +149,6 @@ footer a { padding: 3px 0; }
 @media (max-width: 640px) {
   .wrap { padding: 0 16px; }
   section { padding: 84px 0; }
-  .brand span { display: none; }
   .hero { padding: 252px 0 0; }
   .hero::before, .lost::before { background-position: center top; }
   .hero::before { background-image: url(art/river-hero-m.webp); background-size: max(480px, 100%) 1000px; --melt: linear-gradient(#000 0, #000 520px, rgba(0,0,0,.84) 620px, rgba(0,0,0,.55) 730px, rgba(0,0,0,.26) 840px, rgba(0,0,0,.08) 930px, transparent 996px); }
